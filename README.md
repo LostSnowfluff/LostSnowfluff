@@ -35,11 +35,11 @@
 
 ### Tech Stack
 
-<!-- Tip: You can append more icons to the `i=` parameter below (e.g., spring,ts,react,docker,postgres,redis,linux) -->
+<!-- Tip: Append more icons to `i=` separated by `%2C` (e.g., spring%2Cts%2Creact%2Cdocker%2Cpostgres%2Credis%2Clinux) -->
 <p>
   <picture>
-    <source media="(prefers-color-scheme: dark)" srcset="https://skillicons.dev/icons?i=java,py,js,git,github&theme=dark" />
-    <source media="(prefers-color-scheme: light)" srcset="https://skillicons.dev/icons?i=java,py,js,git,github&theme=light" />
+    <source media="(prefers-color-scheme: dark)" srcset="https://skillicons.dev/icons?i=java%2Cpy%2Cjs%2Cgit%2Cgithub&theme=dark" />
+    <source media="(prefers-color-scheme: light)" srcset="https://skillicons.dev/icons?i=java%2Cpy%2Cjs%2Cgit%2Cgithub&theme=light" />
     <img alt="Tech Stack" src="https://skillicons.dev/icons?i=java,py,js,git,github&theme=light" />
   </picture>
 </p>
@@ -52,6 +52,16 @@
 | :--- | :--- |
 | **OSPP 2025** | Participant · Contributed to [**cas-bigdatalab/piflow**](https://github.com/cas-bigdatalab/piflow), developing read and write connectors for **OpenGauss** and **KingbaseES**. |
 | **GSoC 2025** | Applicant · First formal open-source experience; gained hands-on familiarity with community collaboration and the full contribution workflow. |
+
+#### Recent Merged PRs
+
+<!-- START_SECTION:recent-prs -->
+- `2026-12-17` · [**agentscope-ai/agentscope#4794**](https://github.com/agentscope-ai/agentscope/pull/4794) — fix(rag): preserve blank lines inside Word table cells
+- `2026-12-17` · [**agentscope-ai/agentscope#4712**](https://github.com/agentscope-ai/agentscope/pull/4712) — feat(rag): extract native PowerPoint chart data in PPTParser
+- `2026-12-15` · [**infiniflow/ragflow#23550**](https://github.com/infiniflow/ragflow/pull/23550) — fix(parser): preserve spaces around inline formatting in Markdown headings
+- `2026-12-14` · [**infiniflow/ragflow#23540**](https://github.com/infiniflow/ragflow/pull/23540) — fix(syncer): quote MySQL table names returned by SHOW TABLES
+- `2026-09-14` · [**infiniflow/ragflow#19499**](https://github.com/infiniflow/ragflow/pull/19499) — fix(agent): preserve Boolean values in Variable Assigner
+<!-- END_SECTION:recent-prs -->
 
 ---
 
