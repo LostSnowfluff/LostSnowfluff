@@ -4,9 +4,9 @@
 
 <a href="https://github.com/LostSnowfluff">
   <picture>
-    <source media="(prefers-color-scheme: dark)" srcset="https://readme-typing-svg.demolab.com?font=JetBrains+Mono&weight=500&size=18&duration=3000&pause=1200&color=58A6FF&center=true&vCenter=true&width=640&lines=M.S.+Candidate+%40+Shanghai+Jiao+Tong+University;Exploring+AI+Agents%2C+Microservices+%26+Data+Architecture;Open-Source+Contributor+%C2%B7+Java+%2F+Python+%2F+JavaScript" />
-    <source media="(prefers-color-scheme: light)" srcset="https://readme-typing-svg.demolab.com?font=JetBrains+Mono&weight=500&size=18&duration=3000&pause=1200&color=0969DA&center=true&vCenter=true&width=640&lines=M.S.+Candidate+%40+Shanghai+Jiao+Tong+University;Exploring+AI+Agents%2C+Microservices+%26+Data+Architecture;Open-Source+Contributor+%C2%B7+Java+%2F+Python+%2F+JavaScript" />
-    <img alt="Typing SVG" src="https://readme-typing-svg.demolab.com?font=JetBrains+Mono&weight=500&size=18&duration=3000&pause=1200&color=0969DA&center=true&vCenter=true&width=640&lines=M.S.+Candidate+%40+Shanghai+Jiao+Tong+University;Exploring+AI+Agents%2C+Microservices+%26+Data+Architecture;Open-Source+Contributor+%C2%B7+Java+%2F+Python+%2F+JavaScript" />
+    <source media="(prefers-color-scheme: dark)" srcset="https://readme-typing-svg.demolab.com?font=JetBrains+Mono&weight=500&size=18&duration=3000&pause=1200&color=58A6FF&center=true&vCenter=true&width=680&lines=M.S.+Candidate+%40+Shanghai+Jiao+Tong+University;Exploring+AI+Agents%2C+Microservices+%26+Data+Architecture;Open-Source+Contributor+%C2%B7+Java+%2F+Python+%2F+JavaScript+%2F+Go" />
+    <source media="(prefers-color-scheme: light)" srcset="https://readme-typing-svg.demolab.com?font=JetBrains+Mono&weight=500&size=18&duration=3000&pause=1200&color=0969DA&center=true&vCenter=true&width=680&lines=M.S.+Candidate+%40+Shanghai+Jiao+Tong+University;Exploring+AI+Agents%2C+Microservices+%26+Data+Architecture;Open-Source+Contributor+%C2%B7+Java+%2F+Python+%2F+JavaScript+%2F+Go" />
+    <img alt="Typing SVG" src="https://readme-typing-svg.demolab.com?font=JetBrains+Mono&weight=500&size=18&duration=3000&pause=1200&color=0969DA&center=true&vCenter=true&width=680&lines=M.S.+Candidate+%40+Shanghai+Jiao+Tong+University;Exploring+AI+Agents%2C+Microservices+%26+Data+Architecture;Open-Source+Contributor+%C2%B7+Java+%2F+Python+%2F+JavaScript+%2F+Go" />
   </picture>
 </a>
 
@@ -33,14 +33,13 @@
 
 ---
 
-### Tech Stack
+### Languages
 
-<!-- Tip: Append more icons to `i=` separated by `%2C` (e.g., spring%2Cts%2Creact%2Cdocker%2Cpostgres%2Credis%2Clinux) -->
 <p>
   <picture>
-    <source media="(prefers-color-scheme: dark)" srcset="https://skillicons.dev/icons?i=java%2Cpy%2Cjs%2Cgit%2Cgithub&theme=dark" />
-    <source media="(prefers-color-scheme: light)" srcset="https://skillicons.dev/icons?i=java%2Cpy%2Cjs%2Cgit%2Cgithub&theme=light" />
-    <img alt="Tech Stack" src="https://skillicons.dev/icons?i=java,py,js,git,github&theme=light" />
+    <source media="(prefers-color-scheme: dark)" srcset="https://skillicons.dev/icons?i=java%2Cpy%2Cjs%2Cgo&theme=dark" />
+    <source media="(prefers-color-scheme: light)" srcset="https://skillicons.dev/icons?i=java%2Cpy%2Cjs%2Cgo&theme=light" />
+    <img alt="Languages" src="https://skillicons.dev/icons?i=java,py,js,go&theme=light" />
   </picture>
 </p>
 
