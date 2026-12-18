@@ -45,14 +45,7 @@
 
 ---
 
-### Open-Source Experience
-
-| Program | Project / Details |
-| :--- | :--- |
-| **OSPP 2025** | Participant · Contributed to [**cas-bigdatalab/piflow**](https://github.com/cas-bigdatalab/piflow), developing read and write connectors for **OpenGauss** and **KingbaseES**. |
-| **GSoC 2025** | Applicant · First formal open-source experience; gained hands-on familiarity with community collaboration and the full contribution workflow. |
-
-#### Recent Merged PRs
+### Recent Merged PRs
 
 <!-- START_SECTION:recent-prs -->
 - `2026-12-17` · [**agentscope-ai/agentscope#4794**](https://github.com/agentscope-ai/agentscope/pull/4794) — fix(rag): preserve blank lines inside Word table cells
