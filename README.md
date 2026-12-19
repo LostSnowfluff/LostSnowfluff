@@ -48,11 +48,11 @@
 ### Recent Merged PRs
 
 <!-- START_SECTION:recent-prs -->
+- `2026-12-19` · [**apache/shenyu#9084**](https://github.com/apache/shenyu/pull/9084) — fix(admin): resolve reusable non-body parameters in Swagger 2 imports
 - `2026-12-19` · [**apache/shenyu#9104**](https://github.com/apache/shenyu/pull/9104) — [ISSUE #9103] Skip eligibility scans for disabled match caches
 - `2026-12-17` · [**agentscope-ai/agentscope#4794**](https://github.com/agentscope-ai/agentscope/pull/4794) — fix(rag): preserve blank lines inside Word table cells
 - `2026-12-17` · [**agentscope-ai/agentscope#4712**](https://github.com/agentscope-ai/agentscope/pull/4712) — feat(rag): extract native PowerPoint chart data in PPTParser
 - `2026-12-15` · [**infiniflow/ragflow#23550**](https://github.com/infiniflow/ragflow/pull/23550) — fix(parser): preserve spaces around inline formatting in Markdown headings
-- `2026-12-14` · [**infiniflow/ragflow#23540**](https://github.com/infiniflow/ragflow/pull/23540) — fix(syncer): quote MySQL table names returned by SHOW TABLES
 <!-- END_SECTION:recent-prs -->
 
 ---
