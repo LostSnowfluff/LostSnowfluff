@@ -48,11 +48,11 @@
 ### Recent Merged PRs
 
 <!-- START_SECTION:recent-prs -->
+- `2026-12-31` · [**infiniflow/ragflow#23624**](https://github.com/infiniflow/ragflow/pull/23624) — perf(parser): limit spreadsheet merge lookups to the current row
+- `2026-12-31` · [**infiniflow/ragflow#23425**](https://github.com/infiniflow/ragflow/pull/23425) — fix(parser): keep HTML-only email bodies in searchable chunks
 - `2026-12-30` · [**apache/shenyu#9546**](https://github.com/apache/shenyu/pull/9546) — [ISSUE #9545] Fix cross-namespace data leakage in AbstractNodeDataChangedListener
 - `2026-12-29` · [**agentscope-ai/agentscope#4972**](https://github.com/agentscope-ai/agentscope/pull/4972) — perf(agent): avoid recounting tool result blocks during truncation
 - `2026-12-29` · [**infiniflow/ragflow#23732**](https://github.com/infiniflow/ragflow/pull/23732) — perf(chunker): join DOCX paragraphs once per record
-- `2026-12-28` · [**agentscope-ai/agentscope#4909**](https://github.com/agentscope-ai/agentscope/pull/4909) — fix(tool): follow explicit directory symlinks in relative Glob patterns
-- `2026-12-25` · [**apache/shenyu#9417**](https://github.com/apache/shenyu/pull/9417) — [ISSUE #9416] Fix stale RPC registrations and missed updates in HTTP metadata sync
 <!-- END_SECTION:recent-prs -->
 
 ---
